@@ -8,7 +8,9 @@ Beast tribe allowance information is extracted directly from the game's data and
 
 ### Technical Information
 
-DailyDuty provides options to alert you when you are at a threshold of allowances, either by directly imputing the threshold, or by specifying how many beast tribes-worth of allowances you wish to track.\n\nUpon reaching a new tier in each beast tribe you get 3 additional allowances for that tribe, DailyDuty is unable to track this information and will not consider the extra allowances for tracking purposes.
+DailyDuty provides options to alert you when you are at a threshold of allowances, either by directly imputing the threshold, or by specifying how many beast tribes-worth of allowances you wish to track.
+
+Upon reaching a new tier in each beast tribe you get 3 additional allowances for that tribe, DailyDuty is unable to track this information and will not consider the extra allowances for tracking purposes.
 
 # Status
 ![image](https://user-images.githubusercontent.com/9083275/172266352-06e26758-3105-4a54-93c5-e7eb6c3fb105.png)
@@ -24,10 +26,6 @@ Displays how many Beast Tribe allowances Daily Duty thinks you have
 # Options
 
 ![image](https://user-images.githubusercontent.com/9083275/172266497-8f96a5de-7387-4c76-9575-cc9f31dfb429.png)
-
-### Options
-
-You can enable and disable the module with the Enabled checkbox
 
 ### Mark Complete When
 
