@@ -1,4 +1,3 @@
-# About
 ### Description
 
 Beast Tribes are a daily task that can be completed for experience rewards and to earn progress towards beast tribes affiliations that will unlock unique dyes, glamours, mounts, and housing items.
